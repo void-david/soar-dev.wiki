@@ -1,5 +1,5 @@
 ## Servicios
-Ofrecemos servicios de consultoría y desarrollo de software.
+Ofrecemos servicios de consultoría y desarrollo de software. Los servicios proporcionados son en base a aplicaciónes web y móviles, nuestro equipo de desarrolladores se encargará de entregar un resultado útil y de buena calidad.
 
 ## Quiénes somos
 ![image](https://github.com/user-attachments/assets/723f4d70-b042-44e6-947f-6c3134cc17bb)
