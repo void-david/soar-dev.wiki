@@ -1,6 +1,9 @@
 ## Servicios
 Ofrecemos servicios de consultoría y desarrollo de software. Los servicios proporcionados son en base a aplicaciónes web y móviles, con posibilidad de implementar soluciones de videojuegos. Nuestro equipo de desarrolladores se encargará de entregar un resultado útil y de buena calidad, que cumpla con todos los requisitos, y tenga la capacidad de ser expandido a futuro.
 
+## Misión y Visión
+Nuestra misión es poder brindar productos de calidad a nuestros clientes, al igual que asegurar optimizaciones y posibilidad de expansiòn en todos nuestros proyectos. Nuestra visión es poder ser la empresa número 1 en México de soluciones de Software, al igual que expandir de manera global y aterizar nuestro alcance a diferentes países y continentes.
+
 ## Quiénes somos
 ![image](https://github.com/user-attachments/assets/4ed742b6-70d2-481f-993c-b8dfc6348df5)
 
